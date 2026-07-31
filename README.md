@@ -284,4 +284,4 @@ Star Schema
 
 **Vikas Mishra**
 
-Aspiring Data Engineer
+Aspiring Data Engineer | SQL | Data Warehousing | Databricks
